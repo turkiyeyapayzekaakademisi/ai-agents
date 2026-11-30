@@ -1,0 +1,6 @@
+langchain>=1.0,<2
+langchain-ollama>=1.0,<2
+langchain-google-genai>=4.0,<5
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+requests>=2.32,<3
