@@ -1,0 +1,11 @@
+MEMORY FIX — mevcut langchain_agent_memory projesi için yama
+
+ZIP içindeki main.py, memory/, schema/ ve test/ dosyalarını mevcut projenin ana klasörüne kopyalayın. Klasörleri tamamen silmeyin, yalnızca aynı adlı dosyaları değiştirin. .env, tool dosyaları, agent state, FAISS ve mevcut memory_data korunur.
+
+Çalıştırma: python main.py
+Yerel test: python -m unittest test.test_memory_fix -v
+Eski test: python -m unittest test.test_memory -v
+
+Önceki hatalı veriler otomatik silinmez. Temiz gözlem için program kapalıyken memory_data klasörünü farklı bir ada taşıyıp main.py çalıştırabilirsiniz. Yeni bellek klasörü otomatik oluşur. Eski klasör yedek olarak kalır.
+
+Ollama modelleri: qwen3:4b, bge-m3. Mevcut kütüphaneler yeterli. Yeni LLM çağrıları CPU'da süreyi artırabilir. Yerel sahte model/semantic testleri gerçek LLM kalite testinin yerine geçmez. Özet doğrulaması bilinen prompt tekrarını engeller fakat her anlamsal hatayı yakalayamaz.
