@@ -1,0 +1,13 @@
+{
+  "task": "Haftada kaç gün uzaktan çalışabilirim?",
+  "status": "completed",
+  "completed_steps": [
+    "HR-02: İK-02 | Uzaktan çalışma politikası incelenmiş"
+  ],
+  "pending_steps": [
+    "Uzaktan çalışma günleri bir önceki haftanın cuma gününe kadar yöneticiye bildirilmelidir ve şirket VPN kullanımı zorunludur."
+  ],
+  "temporary_outputs": {
+    "policy_info": "Haftada en fazla **2 gün** uzakt: Haftada en fazla **2 gün** uzaktan çalışabilirsiniz. Uzaktan çalışma günleri bir önceki haftanın cuma gününe kadar yöneticiye bildirilmelidir ve şirket VPN kullanımı zorunludur."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "embedding_model": "bge-m3",
+  "dimension": 1024,
+  "index_sha256": "17d3fc1ebd28e9932a19de8a1a8daefe1bc0f4310ade8e763e8ed496c9d91bfe",
+  "chunks": [
+    {
+      "chunk_id": "HR-01",
+      "source": "hr_policy.md",
+      "heading": "İK-01 | Yıllık izin",
+      "text": "Deneme amaçlı şirket politikasında bir yıldan beş yıla kadar (beş yıl dahil) kıdemi olan çalışanlara yılda 14 iş günü, beş yıldan fazla ve on beş yıldan az kıdemi olanlara 20 iş günü, on beş yıl ve üzeri kıdemi olanlara 26 iş günü izin tanımlanır. İzin talebi İK portalından en az 5 iş günü önce gönderilir. Yönetici onayından sonra izin kesinleşir."
+    },
+    {
+      "chunk_id": "HR-02",
+      "source": "hr_policy.md",
+      "heading": "İK-02 | Uzaktan çalışma",
+      "text": "Çalışanlar haftada en fazla 2 gün uzaktan çalışabilir. Uzaktan çalışma günleri bir önceki haftanın cuma gününe kadar yöneticiye bildirilir. Ekip toplantılarına katılım ve şirket VPN kullanımı zorunludur."
+    },
+    {
+      "chunk_id": "HR-03",
+      "source": "hr_policy.md",
+      "heading": "İK-03 | Çalışma saatleri ve esnek çalışma",
+      "text": "Standart çalışma saatleri hafta içi 09.00–18.00 arasındadır. Öğle molası 12.30–13.30 arasındadır. Yöneticinin onayıyla işe başlama saati 08.00–10.00 arasında seçilebilir. Günlük çalışma süresi korunur."
+    },
+    {
+      "chunk_id": "HR-04",
+      "source": "hr_policy.md",
+      "heading": "İK-04 | Eğitim ve gelişim bütçesi",
+      "text": "Her çalışan için yıllık 15.000 TL eğitim bütçesi tanımlanır. Mesleki eğitimler, sertifika sınavları ve konferanslar bütçeye dahildir. Harcama öncesinde yönetici ve İK onayı alınır; fatura İK portalına yüklenir."
+    },
+    {
+      "chunk_id": "HR-05",
+      "source": "hr_policy.md",
+      "heading": "İK-05 | İşe alım ve oryantasyon",
+      "text": "Yeni çalışanlar ilk hafta şirket kültürü, bilgi güvenliği ve iş sağlığı eğitimlerine katılır. Her yeni çalışana 30 gün boyunca destek verecek bir ekip mentoru atanır. İlk 30 gün sonunda oryantasyon değerlendirmesi yapılır."
+    },
+    {
+      "chunk_id": "HR-06",
+      "source": "hr_policy.md",
+      "heading": "İK-06 | Performans değerlendirme",
+      "text": "Performans görüşmeleri haziran ve aralık aylarında yılda iki defa gerçekleştirilir. Çalışan ve yönetici birlikte hedefleri değerlendirir. Görüşme sonunda sonraki dönem için ölçülebilir üç hedef belirlenir."
+    },
+    {
+      "chunk_id": "HR-07",
+      "source": "hr_policy.md",
+      "heading": "İK-07 | Sağlık ve mazeret izinleri",
+      "text": "Sağlık nedeniyle işe gelinemediğinde yönetici aynı gün bilgilendirilir. Rapor belgesi varsa İK portalına yüklenir. Mazeret izinleri İK tarafından ilgili koşullar ve şirket prosedürü çerçevesinde değerlendirilir."
+    },
+    {
+      "chunk_id": "HR-08",
+      "source": "hr_policy.md",
+      "heading": "İK-08 | Yan haklar ve yemek",
+      "text": "Çalışanlara aylık 6.000 TL yemek kartı desteği sağlanır. Özel sağlık sigortası işe girişten sonraki ay başında başlatılır. Ulaşım desteği şirketin belirlediği servis güzergâhları üzerinden sağlanır."
+    },
+    {
+      "chunk_id": "HR-09",
+      "source": "hr_policy.md",
+      "heading": "İK-09 | Masraf bildirimi",
+      "text": "İş seyahati ve onaylı şirket harcamaları için fatura veya fiş saklanır. Harcamalar en geç 10 iş günü içinde masraf sistemine girilir. Yönetici onayından sonra ödeme bir sonraki ödeme döneminde yapılır."
+    },
+    {
+      "chunk_id": "HR-10",
+      "source": "hr_policy.md",
+      "heading": "İK-10 | İşten ayrılma ve ekipman teslimi",
+      "text": "İşten ayrılan çalışan son çalışma gününe kadar bilgisayar, erişim kartı ve diğer şirket ekipmanlarını teslim eder. İK çıkış görüşmesi düzenler. Bilgi teknolojileri ekibi şirket hesaplarını kapatır."
+    }
+  ]
+}

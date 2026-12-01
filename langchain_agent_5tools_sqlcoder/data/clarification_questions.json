@@ -1,0 +1,22 @@
+{
+  "leave_type": {
+    "question": "Hangi izin türünü öğrenmek istiyorsunuz?",
+    "options": ["Yıllık izin", "Mazeret izni", "Sağlık izni"]
+  },
+  "customer_metric": {
+    "question": "Hangi müşteri grubunu kastediyorsunuz?",
+    "options": ["Tüm müşteriler", "Premium müşteriler", "Standard müşteriler"]
+  },
+  "sales_period": {
+    "question": "Hangi dönemin satış bilgilerini istiyorsunuz?",
+    "options": ["Bu ay", "Bu yıl", "Tüm zamanlar"]
+  },
+  "training_type": {
+    "question": "Eğitimle ilgili hangi bilgiyi istiyorsunuz?",
+    "options": ["Eğitim bütçesi", "Eğitim başvuru süreci", "Oryantasyon eğitimi"]
+  },
+  "general": {
+    "question": "Hangi bilgiyi öğrenmek istediğinizi biraz daha açıklar mısınız?",
+    "options": []
+  }
+}
