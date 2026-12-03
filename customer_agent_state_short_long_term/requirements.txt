@@ -1,0 +1,8 @@
+langchain>=1.0,<2.0
+langchain-ollama
+langchain-google-genai>=4.0
+python-dotenv
+requests
+rich>=13.7,<15
+faiss-cpu>=1.8,<2
+numpy>=1.26,<3
