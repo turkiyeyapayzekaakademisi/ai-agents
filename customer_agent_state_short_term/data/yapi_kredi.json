@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "question": "Yapı Kredi Mobil uygulaması açılmıyor. Ne yapmalıyım?",
+        "answer": "İnternet bağlantınızı kontrol edin, uygulamayı güncelleyin ve telefonunuzu yeniden başlatın."
+    },
+    {
+        "id": 2,
+        "question": "Mobil bankacılık şifremi unuttum. Ne yapmalıyım?",
+        "answer": "Resmi mobil bankacılık uygulamasındaki şifre yenileme seçeneklerini kullanabilirsiniz."
+    },
+    {
+        "id": 3,
+        "question": "SMS doğrulama kodu telefonuma gelmiyor.",
+        "answer": "Telefonunuzun şebeke bağlantısını, SMS engelleme ayarlarını ve kayıtlı telefon numaranızı kontrol edin."
+    },
+    {
+        "id": 4,
+        "question": "Mobil uygulamada bağlantı hatası alıyorum.",
+        "answer": "İnternet bağlantınızı kontrol edin ve farklı bir güvenilir ağ üzerinden tekrar deneyin."
+    },
+    {
+        "id": 5,
+        "question": "İnternet bankacılığı sayfası yüklenmiyor.",
+        "answer": "Tarayıcınızın önbelleğini temizleyin, tarayıcınızı güncelleyin ve resmi internet bankacılığı adresinden tekrar deneyin."
+    },
+    {
+        "id": 6,
+        "question": "Yeni telefonumda mobil bankacılığı nasıl kullanabilirim?",
+        "answer": "Resmi uygulama mağazasından mobil bankacılık uygulamasını yükleyin ve cihaz doğrulama adımlarını takip edin."
+    },
+    {
+        "id": 7,
+        "question": "Mobil bankacılık bildirimleri gelmiyor.",
+        "answer": "Telefonunuzun bildirim izinlerini, uygulama ayarlarını ve pil optimizasyonu ayarlarını kontrol edin."
+    },
+    {
+        "id": 8,
+        "question": "QR kod ile işlem yaparken kamera açılmıyor.",
+        "answer": "Mobil uygulamanın kamera erişim izninin etkin olduğunu kontrol edin."
+    },
+    {
+        "id": 9,
+        "question": "Parmak izi ile mobil bankacılığa giriş yapamıyorum.",
+        "answer": "Telefonunuzun biyometrik doğrulama ayarlarını ve uygulamanın biyometrik giriş seçeneklerini kontrol edin."
+    },
+    {
+        "id": 10,
+        "question": "Mobil bankacılık uygulaması sürekli kapanıyor.",
+        "answer": "Uygulamanın ve işletim sisteminin güncel olduğunu kontrol edin. Sorun devam ederse resmi müşteri destek kanallarına başvurun."
+    }
+]
