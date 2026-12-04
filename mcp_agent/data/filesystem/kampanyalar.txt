@@ -1,0 +1,4 @@
+Örnek mağaza kampanyaları
+WINTER10 kodu ile seçili ürünlerde %10 indirim.
+1.500 TL ve üzeri siparişlerde ücretsiz kargo.
+Bu bilgiler eğitim amaçlı örnek verilerdir.

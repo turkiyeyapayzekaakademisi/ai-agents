@@ -1,0 +1,12 @@
+{
+  "filesystem": {
+    "transport": "stdio",
+    "command": "node",
+    "args": ["{filesystem_entry}", "--read-only", "--confine-roots", "{filesystem_root}"]
+  },
+  "customer_support": {
+    "transport": "stdio",
+    "command": "{python}",
+    "args": ["{project_root}/servers/customer_support_server.py"]
+  }
+}
