@@ -1,0 +1,7 @@
+[
+  {"question": "Şifremi unuttum, ne yapmalıyım?", "answer": "Giriş ekranındaki Şifremi Unuttum seçeneğine tıklayın. Kayıtlı e-posta adresinize gönderilen bağlantı ile yeni şifre belirleyin."},
+  {"question": "Hesabıma giriş yapamıyorum.", "answer": "E-posta adresinizi ve şifrenizi kontrol edin. Sorun devam ederse şifre sıfırlama işlemini deneyin."},
+  {"question": "Doğrulama kodu gelmiyor.", "answer": "Spam klasörünüzü kontrol edin ve yeni bir doğrulama kodu isteyin."},
+  {"question": "Uygulama açılmıyor.", "answer": "Uygulamayı yeniden başlatın ve güncel sürümü kullandığınızı kontrol edin."},
+  {"question": "E-posta adresimi nasıl değiştiririm?", "answer": "Hesabım > Profil Ayarları bölümünden e-posta adresinizi güncelleyebilirsiniz."}
+]

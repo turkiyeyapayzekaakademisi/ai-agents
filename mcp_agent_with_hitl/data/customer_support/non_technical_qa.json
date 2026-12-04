@@ -1,0 +1,7 @@
+[
+  {"question": "Kargom nerede?", "answer": "Siparişlerim ekranından kargo durumunuzu ve takip numaranızı görüntüleyebilirsiniz. Bu destek sistemi canlı kargo verisine erişmez."},
+  {"question": "Fiyatlara KDV dahil mi?", "answer": "Tüm ürün fiyatlarına KDV dahildir."},
+  {"question": "İade süresi kaç gündür?", "answer": "Örnek mağazamızda iade süresi teslimattan itibaren 14 gündür."},
+  {"question": "Hangi ödeme yöntemlerini kullanabilirim?", "answer": "Kredi kartı ve banka kartı ile ödeme yapabilirsiniz."},
+  {"question": "Siparişim ne zaman kargoya verilir?", "answer": "Siparişler genellikle 2 iş günü içerisinde kargoya verilir."}
+]

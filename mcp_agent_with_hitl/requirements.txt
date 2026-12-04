@@ -1,0 +1,5 @@
+langgraph>=1,<2
+langchain-ollama>=1,<2
+langchain-mcp-adapters>=0.1.14,<1
+fastmcp>=2.12,<3
+colorama>=0.4.6,<1
