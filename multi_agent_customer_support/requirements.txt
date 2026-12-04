@@ -1,0 +1,5 @@
+langgraph>=1.0,<2
+langchain-core>=1.0,<2
+langchain-ollama>=1.0,<2
+langchain-mcp-adapters>=0.1.14,<0.3
+fastmcp>=2.12,<3

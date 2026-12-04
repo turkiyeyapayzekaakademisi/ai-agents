@@ -1,0 +1,25 @@
+{
+  "dataset": "demo",
+  "faqs": [
+    {
+      "question": "Mobil uygulama açılmıyor.",
+      "answer": "Uygulamayı güncelleyin, telefonu yeniden başlatın ve yeterli depolama alanı olduğunu kontrol edin."
+    },
+    {
+      "question": "Android veya iOS bildirimleri gelmiyor.",
+      "answer": "Telefon ayarlarından uygulama bildirim izinlerini açın. Rahatsız Etmeyin modunu ve pil optimizasyonunu kontrol edin."
+    },
+    {
+      "question": "Mobil uygulamaya giriş yapamıyorum.",
+      "answer": "İnternet bağlantısını kontrol edin, e-posta adresinizi doğrulayın ve gerekirse Şifremi Unuttum seçeneğini kullanın."
+    },
+    {
+      "question": "Mobil uygulama nasıl yüklenir?",
+      "answer": "Cihazınıza uygun resmi uygulama mağazasını kullanın. Uygulamanın yayıncısını doğrulayın."
+    },
+    {
+      "question": "Mobil videolar donuyor.",
+      "answer": "Bağlantıyı kontrol edin, uygulamayı güncelleyin ve daha düşük video kalitesi seçin."
+    }
+  ]
+}

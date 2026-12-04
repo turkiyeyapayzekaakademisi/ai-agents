@@ -1,0 +1,25 @@
+{
+  "dataset": "demo",
+  "faqs": [
+    {
+      "question": "Nasıl üye olabilirim?",
+      "answer": "Kayıt Ol sayfasında e-posta adresinizle hesap oluşturup e-posta doğrulamasını tamamlayın."
+    },
+    {
+      "question": "Hesap bilgilerimi nasıl güncellerim?",
+      "answer": "Profil > Hesap Ayarları bölümünden ad ve iletişim bilgilerinizi düzenleyebilirsiniz."
+    },
+    {
+      "question": "Destek ekibine nasıl ulaşabilirim?",
+      "answer": "Hesabınızdaki Destek Merkezi bölümünden yeni talep oluşturabilirsiniz."
+    },
+    {
+      "question": "Sertifika nasıl alınır?",
+      "answer": "Örnek platformda ilgili eğitimi yüzde 100 tamamlayan kullanıcılar sertifikalarını Eğitimlerim bölümünden indirebilir."
+    },
+    {
+      "question": "Hesabımı nasıl kapatabilirim?",
+      "answer": "Destek Merkezi üzerinden hesap kapatma talebi oluşturun."
+    }
+  ]
+}

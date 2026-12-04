@@ -1,0 +1,25 @@
+{
+  "dataset": "demo",
+  "faqs": [
+    {
+      "question": "Web sitesine giriş yapamıyorum.",
+      "answer": "Tarayıcı çerezlerini ve önbelleğini temizleyin. Gizli sekmede tekrar deneyin. Gerekirse şifrenizi sıfırlayın."
+    },
+    {
+      "question": "Tarayıcıda video oynatılmıyor.",
+      "answer": "Tarayıcıyı güncelleyin, reklam engelleyiciyi geçici olarak kapatıp tekrar deneyin ve internet bağlantısını kontrol edin."
+    },
+    {
+      "question": "Web sitesi boş sayfa gösteriyor.",
+      "answer": "Sayfayı yenileyin, farklı bir tarayıcı deneyin ve tarayıcı eklentilerinin etkisini kontrol edin."
+    },
+    {
+      "question": "Hangi tarayıcıları kullanabilirim?",
+      "answer": "Chrome, Edge, Firefox veya Safari tarayıcılarının güncel sürümlerini kullanabilirsiniz."
+    },
+    {
+      "question": "Web uygulaması yavaş çalışıyor.",
+      "answer": "Gereksiz sekmeleri kapatın, bağlantınızı kontrol edin ve önbelleği temizleyin."
+    }
+  ]
+}

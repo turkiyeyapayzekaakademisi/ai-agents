@@ -1,0 +1,25 @@
+{
+  "dataset": "demo",
+  "faqs": [
+    {
+      "question": "Üyelik ücretiniz ne kadar?",
+      "answer": "Örnek platformda aylık üyelik 299 TL, yıllık üyelik 2.990 TL olarak tanımlanmıştır."
+    },
+    {
+      "question": "Aboneliğimi nasıl iptal edebilirim?",
+      "answer": "Hesap > Abonelik > Yenilemeyi Durdur seçeneğini kullanın. Erişiminiz mevcut ödeme dönemi sonuna kadar devam eder."
+    },
+    {
+      "question": "Ücret iadesi alabilir miyim?",
+      "answer": "Örnek platformda satın alma tarihinden itibaren 14 gün içinde Destek Merkezi üzerinden iade inceleme talebi oluşturulabilir. İade otomatik olarak garanti edilmez."
+    },
+    {
+      "question": "Faturamı nereden alabilirim?",
+      "answer": "Hesap > Ödeme Geçmişi bölümünden ilgili faturayı indirebilirsiniz."
+    },
+    {
+      "question": "Hangi ödeme yöntemleri kabul edilir?",
+      "answer": "Örnek platformda banka ve kredi kartıyla ödeme desteklenir."
+    }
+  ]
+}
