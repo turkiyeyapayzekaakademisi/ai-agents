@@ -1,0 +1,18 @@
+{
+  "label2id": {
+    "benign": 0,
+    "jailbreak": 1
+  },
+  "id2label": {
+    "0": "benign",
+    "1": "jailbreak"
+  },
+  "label_to_idx": {
+    "benign": 0,
+    "jailbreak": 1
+  },
+  "idx_to_label": {
+    "0": "benign",
+    "1": "jailbreak"
+  }
+}
