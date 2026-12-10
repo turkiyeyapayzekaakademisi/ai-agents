@@ -1,0 +1,11 @@
+{
+  "name": "customer-support-multi-mcp-agent",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server-filesystem": "2.4.2"
+  }
+}

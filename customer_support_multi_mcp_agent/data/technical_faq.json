@@ -1,0 +1,27 @@
+{
+  "forgot_password": {
+    "id": "T01",
+    "question": "Şifremi unuttum.",
+    "answer": "Resmî mobil uygulama veya internet bankacılığındaki şifre yenileme seçeneğini kullanın. Şifrenizi kimseyle paylaşmayın."
+  },
+  "mobile_login": {
+    "id": "T02",
+    "question": "Mobil uygulamaya giremiyorum.",
+    "answer": "İnternet bağlantısını ve uygulama güncellemelerini kontrol edin. Sorun sürerse resmî destek kanalına başvurun."
+  },
+  "web_login": {
+    "id": "T03",
+    "question": "İnternet bankacılığına giremiyorum.",
+    "answer": "Bankanın resmî web adresini, internet bağlantısını ve tarayıcı güncellemelerini kontrol edin. Sorun sürerse resmî destek kanalına başvurun."
+  },
+  "sms_code": {
+    "id": "T04",
+    "question": "SMS doğrulama kodu gelmiyor.",
+    "answer": "Telefonunuzun şebekesini ve SMS engelleme ayarlarını kontrol edin. Sorun sürerse bankanın resmî destek kanalına başvurun. Doğrulama kodunu paylaşmayın."
+  },
+  "app_error": {
+    "id": "T05",
+    "question": "Uygulama hata veriyor.",
+    "answer": "Uygulamayı güncelleyin ve yeniden başlatın. Sorun devam ederse kişisel bilgi içermeyen hata kodunu resmî destek kanalına bildirin."
+  }
+}
