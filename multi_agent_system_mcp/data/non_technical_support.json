@@ -1,0 +1,30 @@
+{
+  "source": "Kurgusal demo şirketi; gerçek şirket politikası değildir.",
+  "faq": [
+    {
+      "id": "N01",
+      "question": "İade süresi nedir?",
+      "answer": "Demo şirket politikasında uygun ürünler için teslimattan itibaren 14 gün içinde iade talebi alınır."
+    },
+    {
+      "id": "N02",
+      "question": "Siparişimi nasıl iptal ederim?",
+      "answer": "Hazırlık aşamasındaki sipariş için Siparişlerim bölümünden iptal talebi oluşturabilirsiniz."
+    },
+    {
+      "id": "N03",
+      "question": "Hangi ödeme yöntemleri var?",
+      "answer": "Demo sistem kredi kartı ve banka kartı kabul eder."
+    },
+    {
+      "id": "N04",
+      "question": "Destek çalışma saatleri nedir?",
+      "answer": "Hafta içi 09:00–18:00 arasında destek verilir."
+    },
+    {
+      "id": "N05",
+      "question": "Faturamı nereden alabilirim?",
+      "answer": "Hesabım > Siparişlerim > Fatura bölümünden indirebilirsiniz."
+    }
+  ]
+}

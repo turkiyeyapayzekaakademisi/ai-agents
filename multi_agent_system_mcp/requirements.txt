@@ -1,0 +1,10 @@
+# LangGraph: StateGraph, MessagesState, ToolNode
+langgraph>=1.0,<2.0
+# LangChain temel mesaj, tool ve runnable sınıfları
+langchain-core>=1.0,<2.0
+# Yerel Ollama ChatOllama entegrasyonu
+langchain-ollama>=1.0,<2.0
+# Resmi MCP Python SDK (FastMCP dahildir; ayrı fastmcp paketi gerekmez)
+mcp>=1.12,<2.0
+# MCP tool discovery ve async LangChain adaptasyonu
+langchain-mcp-adapters>=0.2,<0.4
