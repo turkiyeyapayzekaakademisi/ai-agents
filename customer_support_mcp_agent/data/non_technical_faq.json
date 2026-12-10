@@ -1,0 +1,27 @@
+{
+  "lost_card": {
+    "id": "N01",
+    "question": "Kredi kartımı kaybettim.",
+    "answer": "Kartınızı gecikmeden bankanın resmî mobil uygulaması veya kayıp/çalıntı kart hattı üzerinden kullanıma kapattırın. Şüpheli işlemleri bankaya bildirin."
+  },
+  "customer_service": {
+    "id": "N02",
+    "question": "Müşteri hizmetlerine ulaşamıyorum.",
+    "answer": "Bankanın resmî web sitesindeki alternatif iletişim kanallarını kontrol edin veya bir şubeye başvurun."
+  },
+  "card_delivery": {
+    "id": "N03",
+    "question": "Kartım ne zaman teslim edilecek?",
+    "answer": "Kart teslimat durumunu bankanın resmî kanallarından sorgulayın. Kesin tarih için bankayla iletişime geçin."
+  },
+  "card_limit": {
+    "id": "N04",
+    "question": "Kart limitimi nasıl değiştirebilirim?",
+    "answer": "Limit değişikliği talebinizi bankanın resmî kanallarından iletin. Onay bankanın değerlendirmesine bağlıdır."
+  },
+  "branch_hours": {
+    "id": "N05",
+    "question": "Şube çalışma saatleri nedir?",
+    "answer": "İlgili şubenin güncel çalışma saatlerini bankanın resmî web sitesinden kontrol edin."
+  }
+}

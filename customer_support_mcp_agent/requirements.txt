@@ -1,0 +1,12 @@
+# MCP Server ve SDK
+fastmcp==2.14.5
+mcp==1.29.0
+langchain-mcp-adapters==0.3.1
+
+# Agent ve Ollama
+langgraph>=1,<2
+langchain-core>=1,<2
+langchain-ollama>=1,<2
+
+# Renkli terminal loglari
+colorama==0.4.6
