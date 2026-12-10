@@ -1,0 +1,14 @@
+# Python 3.11 önerilir. Tek venv; fastmcp ve resmi mcp SDK ayrı paketlerdir.
+langgraph>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-ollama>=1.0,<2.0
+langchain-mcp-adapters>=0.2,<0.4
+fastmcp==2.14.5
+mcp>=1.23,<2.0
+# HF CPU classifier runtime
+transformers>=4.51,<5
+huggingface-hub>=0.34,<1.0
+torch>=2.6,<3
+sentencepiece>=0.2,<1
+protobuf>=4.25,<7
+safetensors>=0.5,<1

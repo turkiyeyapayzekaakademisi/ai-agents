@@ -1,0 +1,30 @@
+{
+  "source": "Kurgusal demo şirketi; gerçek şirket politikası değildir.",
+  "faq": [
+    {
+      "id": "T01",
+      "question": "Şifremi unuttum.",
+      "answer": "Giriş ekranında Şifremi Unuttum seçeneğine basın. Kayıtlı e-posta adresinize sıfırlama bağlantısı gönderilir."
+    },
+    {
+      "id": "T02",
+      "question": "Mobil uygulama açılmıyor.",
+      "answer": "Uygulamayı güncelleyin, cihazı yeniden başlatın ve tekrar deneyin."
+    },
+    {
+      "id": "T03",
+      "question": "Web uygulamasında sayfa açılmıyor.",
+      "answer": "Tarayıcı önbelleğini temizleyin veya gizli pencerede tekrar deneyin."
+    },
+    {
+      "id": "T04",
+      "question": "Doğrulama kodum gelmiyor.",
+      "answer": "Kayıtlı iletişim bilgilerini ve spam klasörünü kontrol edin. 60 saniye sonra tekrar kod isteyin."
+    },
+    {
+      "id": "T05",
+      "question": "Girişte hata alıyorum.",
+      "answer": "Kullanıcı adı ve şifreyi kontrol edin. Sorun sürerse hata mesajıyla destek ekibine başvurun."
+    }
+  ]
+}
