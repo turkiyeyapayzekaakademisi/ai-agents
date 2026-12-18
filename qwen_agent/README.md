@@ -1,4 +1,4 @@
-# Yapı Kredi Agent Projesi — Aşama 5
+# Agent Projesi — Aşama 5
 
 Ollama'da yerel çalışan Qwen3 4B modelinin LangChain agent ile kullanıldığı eğitim projesi.
 Greeting, SerpAPI Web Search ve SSS tool'ları içerir. Resmi banka sistemi değildir.
@@ -44,7 +44,6 @@ flowchart TD
 - State her yeni sorgu ile sıfırlanır. Kalıcı memory veya checkpointer kullanılmaz.
 - LLM ve tool adımları tamamlandıkça panel yenilenir. Ara sonuçlar özetlenir; tam tool sonuçları messages alanındadır.
 
-Canlı state kontrolü için "Kredi kartımı kaybettim" veya "Yapı Kredi'nin güncel kampanyalarını araştır" yazın.
 Panelin son sürümü, işlem bittikten sonra terminalde görünür kalır. Gerçek modelin hangi tool'u seçeceğini önceden garantilemek mümkün değildir.
 
 ## Tool'lar
@@ -63,8 +62,6 @@ Her sorgu bağımsızdır; üç tool da tanımlıdır.
 - Merhaba
 - Kredi kartımı kaybettim, ne yapmalıyım?
 - Mobil bankacılık uygulamasına giremiyorum.
-- Yapı Kredi'nin güncel kampanyaları nelerdir?
-- Yapı Kredi'nin güncel EFT ücretini resmi sitesinden araştır.
 
 Terminalde [TOOL] satırları çalıştırılan tool'ları gösterir. Gerçek arama için
 geçerli API anahtarı, internet ve SerpAPI kotası gerekir. Arama sonuçları
