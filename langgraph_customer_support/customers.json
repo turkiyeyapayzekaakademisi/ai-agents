@@ -1,0 +1,53 @@
+{
+    "1001": {
+        "name": "Ahmet Yılmaz",
+        "debt": {
+            "has_debt": true,
+            "amount_try": 4500
+        },
+        "deposit_rates": [
+            {
+                "term_days": 32,
+                "annual_gross_percent": 35.0
+            },
+            {
+                "term_days": 92,
+                "annual_gross_percent": 36.0
+            }
+        ]
+    },
+    "1002": {
+        "name": "Ayşe Demir",
+        "debt": {
+            "has_debt": false,
+            "amount_try": 0
+        },
+        "deposit_rates": [
+            {
+                "term_days": 32,
+                "annual_gross_percent": 37.0
+            },
+            {
+                "term_days": 92,
+                "annual_gross_percent": 38.0
+            }
+        ]
+    },
+    "1003": {
+        "name": "Mehmet Kaya",
+        "debt": {
+            "has_debt": true,
+            "amount_try": 12500
+        },
+        "deposit_rates": [
+            {
+                "term_days": 32,
+                "annual_gross_percent": 34.0
+            },
+            {
+                "term_days": 92,
+                "annual_gross_percent": 35.0
+            }
+        ]
+    }
+}

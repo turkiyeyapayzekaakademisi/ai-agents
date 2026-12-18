@@ -1,0 +1,8 @@
+# LangGraph graph ve state yönetimi
+langgraph>=1.0,<2.0
+
+# LangChain mesajları ve tool altyapısı
+langchain-core>=1.0,<2.0
+
+# Ollama LLM entegrasyonu
+langchain-ollama>=1.0,<2.0
