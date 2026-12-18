@@ -1,0 +1,14 @@
+# Agent ve tool altyapısı
+langchain>=1.0,<2.0
+
+# Ollama modeli ile doğrudan iletişim
+langchain-ollama>=1.0,<2.0
+
+# SerpAPI HTTP istekleri
+requests>=2.31,<3.0
+
+# .env dosyasından ortam değişkenlerini yükleme
+python-dotenv>=1.0,<2.0
+
+# Agent state paneli ve terminal gözlemleme
+rich>=13.7,<15.0

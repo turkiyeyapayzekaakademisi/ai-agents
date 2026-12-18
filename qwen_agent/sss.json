@@ -1,0 +1,22 @@
+[
+    {
+        "soru": "Kredi kartımı kaybettim, ne yapmalıyım?",
+        "cevap": "Kartınızı kullanıma kapatmak için bankanın resmi destek kanallarına başvurunuz."
+    },
+    {
+        "soru": "Mobil bankacılık uygulamasına giremiyorum.",
+        "cevap": "İnternet bağlantınızı ve uygulamanızın güncelliğini kontrol ediniz. Sorun devam ederse bankanın resmi destek kanallarına başvurunuz."
+    },
+    {
+        "soru": "Mobil bankacılık şifremi unuttum.",
+        "cevap": "Resmi mobil bankacılık uygulamasındaki şifre yenileme seçeneklerini kullanabilirsiniz."
+    },
+    {
+        "soru": "Kredi kartımın şifresini unuttum.",
+        "cevap": "Kart şifrenizi yenilemek için bankanın resmi işlem kanallarını kullanınız."
+    },
+    {
+        "soru": "Hesap hareketlerimi nasıl görüntüleyebilirim?",
+        "cevap": "Mobil veya internet bankacılığı üzerinden hesap hareketlerinizi görüntüleyebilirsiniz."
+    }
+]
